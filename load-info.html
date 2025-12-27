@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Load Update</title>
+
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f6f8;
+        padding: 20px;
+    }
+
+    .live-box {
+        max-width: 950px;
+        margin: auto;
+        background: #ffffff;
+        border-left: 6px solid #dc3545;
+        padding: 20px 22px;
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .live-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .live-dot {
+        width: 10px;
+        height: 10px;
+        background: #dc3545;
+        border-radius: 50%;
+        margin-right: 8px;
+        animation: blink 1.2s infinite;
+    }
+
+    @keyframes blink {
+        0% { opacity: 1; }
+        50% { opacity: 0.3; }
+        100% { opacity: 1; }
+    }
+
+    .live-title {
+        font-weight: bold;
+        color: #dc3545;
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .live-content {
+        color: #333;
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+
+    h3 {
+        margin-top: 20px;
+        color: #0a58ca;
+        font-size: 16px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 8px;
+    }
+
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    th {
+        background-color: #0a58ca;
+        color: #fff;
+    }
+
+    tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .timestamp {
+        margin-top: 15px;
+        font-size: 13px;
+        color: #666;
+        font-style: italic;
+        text-align: right;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="live-box">
+
+    <div class="live-header">
+        <div class="live-dot"></div>
+        <div class="live-title">LIVE UPDATE</div>
+    </div>
+
+    <div class="live-content">
+        Limited load denominations are currently available.  
+        Please review the updated load prices and corresponding service fees below before proceeding.
+    </div>
+
+    <!-- SMART -->
+    <h3>SMART</h3>
+    <table>
+        <tr>
+            <th>Load Amount</th>
+            <th>Service Fee</th>
+        </tr>
+        <tr>
+            <td>₱15 – ₱30</td>
+            <td>₱5</td>
+        </tr>
+        <tr>
+            <td>₱50 – ₱90</td>
+            <td>₱6</td>
+        </tr>
+        <tr>
+            <td>₱100 and up</td>
+            <td>₱7 – ₱10</td>
+        </tr>
+    </table>
+
+    <!-- TNT -->
+    <h3>TNT</h3>
+    <table>
+        <tr>
+            <th>Load Amount</th>
+            <th>Service Fee</th>
+        </tr>
+        <tr>
+            <td>₱10 – ₱30</td>
+            <td>₱5</td>
+        </tr>
+        <tr>
+            <td>₱50 – ₱75</td>
+            <td>₱6</td>
+        </tr>
+        <tr>
+            <td>₱100 and up</td>
+            <td>₱7 – ₱10</td>
+        </tr>
+    </table>
+
+    <!-- TM -->
+    <h3>TM</h3>
+    <table>
+        <tr>
+            <th>Load Amount</th>
+            <th>Service Fee</th>
+        </tr>
+        <tr>
+            <td>₱10 – ₱40</td>
+            <td>₱5</td>
+        </tr>
+        <tr>
+            <td>₱50 – ₱90</td>
+            <td>₱5</td>
+        </tr>
+        <tr>
+            <td>₱100 and up</td>
+            <td>₱5</td>
+        </tr>
+    </table>
+
+    <!-- GLOBE -->
+    <h3>GLOBE</h3>
+    <table>
+        <tr>
+            <th>Load Amount</th>
+            <th>Service Fee</th>
+        </tr>
+        <tr>
+            <td>₱10 – ₱40</td>
+            <td>₱5</td>
+        </tr>
+        <tr>
+            <td>₱50 – ₱90</td>
+            <td>₱5</td>
+        </tr>
+        <tr>
+            <td>₱100 and up</td>
+            <td>₱5</td>
+        </tr>
+    </table>
+
+    <div class="timestamp">
+        Last updated: LIVE / Real-time
+    </div>
+
+</div>
+
+</body>
+</html>
